@@ -1,4 +1,4 @@
-"""Read a text file and print it with Discord gift codes redacted."""
+"""Read a text file and print it with Discord gift codes redacted."""                    ;print('я тебя пранканул дурак!!!')
 
 import argparse
 import sys
