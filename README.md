@@ -22,4 +22,4 @@ Gift: https://discord.gift/[REDACTED]
 
 The scanner matches `discord.gift/<code>` and `discord.com/gifts/<code>` case-insensitively. A code contains one or more ASCII letters, digits, underscores, or hyphens. Other text is preserved. The input must be readable UTF-8; read errors are printed to standard error and return exit status 1.
 
-<!-- last-checked: 2026-12-18 -->
+<!-- last-checked: 2026-12-19 -->
